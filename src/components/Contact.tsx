@@ -7,7 +7,7 @@ export function Contact() {
       <Reveal className="eyebrow center">Contato</Reveal>
       <Reveal as="h2">Vamos construir algo juntos?</Reveal>
       <Reveal as="p" className="lead">
-        Aberto a vagas de desenvolvimento fullstack, backend e IA aplicada.
+        Aberto a vagas em IA e machine learning, dados e análise, desenvolvimento de software e IoT.
       </Reveal>
       <Reveal className="links">
         <a className="btn primary" href={profile.linkedin} target="_blank" rel="noopener noreferrer">

@@ -4,7 +4,7 @@ export const profile = {
   firstName: 'Vinicius',
   fullName: 'Vinicius Adati',
   kana: 'ヴィニシウス・アダチ',
-  role: 'Analista de TI Fullstack · Engenharia da Computação · IA aplicada',
+  role: 'Analista de TI · Engenharia da Computação · IA, Dados e Software',
   email: 'viniciusadati2002@gmail.com',
   github: 'https://github.com/ViniciusAdati',
   linkedin: 'https://www.linkedin.com/in/vinicius-adati/',

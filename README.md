@@ -8,10 +8,10 @@ Meu site pessoal: quem sou, trajetória, stack e projetos.
 
 ## Seções
 
-- **Sobre:** analista de TI fullstack, Engenharia da Computação (IFSP) e Tecnólogo em IA (FIAP).
+- **Sobre:** analista de TI com atuação em IA, dados e software; Engenharia da Computação (IFSP) e Tecnólogo em IA (FIAP).
 - **Trajetória:** linha do tempo de trabalho e estudos.
-- **Skills:** stack de frontend, backend, dados e IA, infraestrutura e embarcados.
-- **Projetos:** Touchless Desktop Controller, Classificação de embalagens com CNN, FarmTech, Compilador de Visualg e SegurAÍ, com imagens e vídeos.
+- **Skills:** IA e machine learning, dados e análise, bancos de dados, backend, frontend, IoT e infraestrutura.
+- **Projetos:** Touchless Desktop Controller em destaque e 10 projetos com filtro por área (IA & Dados, Software, IoT), cada um com link para o repositório: previsão de cultura agrícola, CNN de embalagens, SEBO Online, uso global da internet, FarmTech (IoT e ML), CaneGuard, análise de milho e soja em R, Compilador de Visualg e SegurAÍ.
 - **Contato.**
 
 ## Tecnologias

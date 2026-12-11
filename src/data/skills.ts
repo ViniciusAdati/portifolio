@@ -4,10 +4,10 @@ export interface SkillGroup {
 }
 
 export const skillGroups: SkillGroup[] = [
+  { title: 'IA & Machine Learning', items: ['Python', 'scikit-learn', 'TensorFlow/Keras', 'OpenCV', 'MediaPipe'] },
+  { title: 'Dados & Análise', items: ['pandas', 'Jupyter', 'R', 'Plotly', 'Streamlit', 'Dashboards'] },
+  { title: 'Bancos de dados', items: ['PostgreSQL', 'MySQL', 'Oracle', 'Modelagem SQL'] },
+  { title: 'Backend & APIs', items: ['NestJS', 'Node.js', 'Express', 'APIs REST', 'Integrações'] },
   { title: 'Frontend', items: ['React', 'TypeScript', 'Redux'] },
-  { title: 'Backend', items: ['NestJS', 'Node.js'] },
-  { title: 'Dados & IA', items: ['Python'] },
-  { title: 'Modelagem & Dados', items: ['PostgreSQL', 'MySQL'] },
-  { title: 'Docker & AWS', items: ['Docker'] },
-  { title: 'Infra', items: ['Linux'] },
+  { title: 'IoT, Infra & Automação', items: ['C++ · ESP32', 'Docker', 'AWS', 'Linux', 'Automações'] },
 ]
