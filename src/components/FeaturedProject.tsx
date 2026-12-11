@@ -90,9 +90,11 @@ export function FeaturedProject({ project }: { project: FeaturedData }) {
             </span>
           ))}
         </div>
-        <a className="more" href={project.repo} target="_blank" rel="noopener noreferrer">
-          Ver código no GitHub →
-        </a>
+        {project.repo && (
+          <a className="more" href={project.repo} target="_blank" rel="noopener noreferrer">
+            Ver código no GitHub →
+          </a>
+        )}
       </div>
     </Reveal>
   )

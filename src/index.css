@@ -151,3 +151,10 @@
   /* utilitários dos componentes React */
   .eyebrow.center{justify-content:center}
   .all-projects{margin-top:44px;text-align:center}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:64px}
+  .filter{font:inherit;font-size:.86rem;color:inherit;padding:9px 18px;border-radius:99px;border:1px solid #ffffff26;background:#ffffff08;cursor:pointer;transition:.25s}
+  .filter small{opacity:.55;margin-left:4px}
+  .filter:hover{border-color:#ffdf0088}
+  .filter.active{background:var(--yellow);color:#0c0c10;border-color:var(--yellow);font-weight:600}
+  .filter:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+  .filters + .grid{margin-top:28px}

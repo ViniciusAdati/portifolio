@@ -4,26 +4,25 @@ export function About() {
   return (
     <section id="sobre">
       <Reveal className="eyebrow">Sobre mim</Reveal>
-      <Reveal as="h2">Engenharia de software com especialização em IA aplicada.</Reveal>
+      <Reveal as="h2">Tecnologia de ponta a ponta: software, dados e IA aplicada.</Reveal>
       <Reveal as="p" className="lead">
-        Sou <b>Analista de TI Fullstack</b>, cursando os créditos finais do{' '}
+        Sou <b>Analista de TI</b>, cursando os créditos finais do{' '}
         <b>Bacharelado em Engenharia da Computação</b> (início em 2021) e, desde janeiro de 2026, também{' '}
-        <b>Tecnólogo em Inteligência Artificial pela FIAP</b> — uma combinação que une base sólida de engenharia de
-        software a especialização em IA aplicada.
+        <b>Tecnólogo em Inteligência Artificial pela FIAP</b>. Gosto de problemas que atravessam áreas: do dado bruto
+        ao modelo, do sensor ao painel, da API à tela.
       </Reveal>
       <Reveal as="p" className="lead">
         Minha trajetória começou em outubro de 2023, como bolsista, evoluiu para estágio e hoje atuo como Analista de
-        TI. Por fazer parte de uma startup, passei por praticamente todas as camadas do desenvolvimento:{' '}
-        <b>dashboards, modelagem e administração de banco de dados, APIs REST, integração de sistemas e automações</b>{' '}
-        — o que me deu uma visão ampla de como um produto de software funciona de ponta a ponta.
+        TI em uma startup. Lá passei por praticamente todas as camadas de um produto:{' '}
+        <b>dashboards, modelagem e administração de banco de dados, APIs REST, integração de sistemas e automações</b>.
       </Reveal>
       <Reveal as="p" className="lead">
-        No backend trabalho com <b>NestJS e Python</b>; no frontend, com <b>React e TypeScript</b>. Também tenho
-        projetos autorais em Jupyter Notebook, R e Python e experiência com C++ para comunicação entre ESP32 e
-        aplicações web.
+        Nos projetos acadêmicos e pessoais trabalho com <b>machine learning e visão computacional</b> (scikit-learn,
+        TensorFlow, OpenCV), <b>análise de dados</b> em Python e R, <b>IoT</b> com ESP32 e{' '}
+        <b>desenvolvimento web</b> com React, TypeScript e Node.js.
       </Reveal>
       <Reveal className="avail">
-        <i /> Disponível para novas oportunidades
+        <i /> Disponível para oportunidades em IA, dados e desenvolvimento
       </Reveal>
     </section>
   )
