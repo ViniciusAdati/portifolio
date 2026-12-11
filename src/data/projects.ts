@@ -221,10 +221,11 @@ export const projectCards: ProjectCardData[] = [
     tag: 'Compiladores · IFSP',
     title: 'Compilador de Visualg (Portugol)',
     description:
-      'Ferramenta em Python que analisa e executa código Visualg, a linguagem usada para ensinar lógica de programação. Tem interface gráfica e suporta variáveis, funções, se/senão, escolha/caso e laços.',
+      'Compilador e interpretador de Visualg, a linguagem usada para ensinar lógica de programação, com as fases léxica, sintática e semântica separadas e uma IDE própria que mostra tokens, árvore sintática, tabela de símbolos e erros com a linha exata.',
     image: portugolImg,
-    imageAlt: 'Interface do compilador de Visualg em Python',
-    stack: 'Python · Tkinter',
+    imageAlt: 'IDE do compilador de Visualg executando um programa com funções',
+    stat: { value: '4 fases', label: 'léxica, sintática, semântica e execução, com 19 testes' },
+    stack: 'Python · Tkinter · unittest',
     repo: repo('portugol-compiler-python'),
   },
   {
