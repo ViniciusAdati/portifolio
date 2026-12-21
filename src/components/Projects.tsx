@@ -3,6 +3,7 @@ import { areas, featured, projectCards } from '../data/projects'
 import type { Area } from '../data/projects'
 import { profile } from '../data/profile'
 import { FeaturedProject } from './FeaturedProject'
+import { Carousel } from './Carousel'
 import { ProjectCard } from './ProjectCard'
 import { Reveal } from './Reveal'
 
@@ -35,11 +36,14 @@ export function Projects() {
         })}
       </div>
 
-      <div className="grid" key={area}>
-        {visible.map((p, i) => (
-          <ProjectCard key={p.id} project={p} delay={(i % 2) * 100} />
+      {/* key={area}: ao trocar o filtro o carrossel é recriado e volta ao primeiro projeto */}
+      <Carousel
+        key={area}
+        label="Projetos"
+        items={visible.map((p) => (
+          <ProjectCard key={p.id} project={p} />
         ))}
-      </div>
+      />
 
       <Reveal className="all-projects">
         <a className="btn" href={profile.github} target="_blank" rel="noopener noreferrer">
