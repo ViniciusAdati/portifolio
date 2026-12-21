@@ -161,11 +161,15 @@
 
   /* carrossel de projetos */
   .filters + .carousel{margin-top:28px}
-  .carousel-track{--gap:clamp(14px,1.6vw,24px);gap:var(--gap);list-style:none;margin:0;padding:14px 4px 22px;position:relative;display:flex;overflow-x:auto;overscroll-behavior-x:contain;
-    scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .carousel-track::-webkit-scrollbar{display:none}
-  .carousel-track:focus-visible{outline:2px solid var(--yellow);outline-offset:4px;border-radius:20px}
-  .carousel-slide{flex:0 0 calc((100% - var(--gap) * (var(--n,1) - 1)) / var(--n,1));min-width:0;scroll-snap-align:start;display:flex}
+  .carousel-viewport{overflow:hidden;padding:14px 4px 22px;margin:0 -4px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+  .carousel-viewport.dragging{cursor:grabbing}
+  .carousel-viewport.dragging a{pointer-events:none}
+  .carousel-viewport img{-webkit-user-drag:none;user-select:none}
+  .carousel-viewport:focus-visible{outline:2px solid var(--yellow);outline-offset:4px;border-radius:20px}
+  .carousel-track{--gap:clamp(14px,1.6vw,24px);gap:var(--gap);list-style:none;margin:0 4px;padding:0;display:flex;
+    transition:transform .65s cubic-bezier(.65,0,.25,1),opacity .25s ease;will-change:transform}
+  .carousel-track[data-fade="out"]{transition:opacity .22s ease}
+  .carousel-slide{flex:0 0 calc((100% - var(--gap) * (var(--n,1) - 1)) / var(--n,1));min-width:0;display:flex}
   .carousel-slide>.card-wrap{flex:1;min-width:0}
   .carousel-slide .reveal{opacity:1;transform:none;transition:none}
   .carousel-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px}
@@ -177,7 +181,7 @@
   .dot{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;position:relative}
   .dot::before{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:99px;background:#ffffff40;transition:.3s}
   .dot.active::before{width:26px;margin-left:-13px;background:var(--yellow)}
-  .reduce .carousel-track{scroll-behavior:auto}
+  .reduce .carousel-track{transition:none!important}
   .reduce .dot::before,.reduce .carousel-btn{transition:none}
 
   /* cards fluidos (320px → 2560px) */
@@ -189,3 +193,17 @@
   .carousel-slide .card .stack{margin-top:auto;padding-top:clamp(14px,1.4vw,20px);font-size:clamp(.72rem,.7rem + .1vw,.8rem)}
   .carousel-slide .card .more{margin-top:clamp(10px,1vw,16px)}
   .carousel-slide .card>.tag,.carousel-slide .card>h3{overflow-wrap:anywhere}
+
+  /* janela alta o bastante: filtros + cards + setas/pontinhos + botão na mesma tela */
+  @media (min-width:700px) and (min-height:560px){
+    #projetos{padding-bottom:clamp(40px,7dvh,110px)}
+    .filters{margin-top:clamp(28px,6dvh,64px)}
+    .carousel-viewport{padding-top:clamp(4px,1.2dvh,14px);padding-bottom:clamp(6px,1.6dvh,22px)}
+    .carousel-track{align-items:flex-start}
+    .carousel-slide{align-self:flex-start}
+    .carousel-slide .thumb{max-height:clamp(84px,calc(100dvh - 730px),250px)}
+    .carousel-slide .card{padding-top:clamp(14px,2.2dvh,30px);padding-bottom:clamp(14px,2.2dvh,28px)}
+    .carousel-slide .card p{line-height:1.5}
+    .all-projects{margin-top:clamp(8px,1.4dvh,44px)}
+    .all-projects .btn{padding-block:clamp(10px,1.6dvh,15px)}
+  }
